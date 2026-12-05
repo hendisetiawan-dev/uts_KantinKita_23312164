@@ -79,3 +79,51 @@ Pengembangan proyek ini menggunakan Git dan GitHub untuk mengelola dokumentasi, 
 Proyek Ujian Tengah Semester  
 Mata Kuliah: Proyek Perangkat Lunak  
 Proyek: KantinKita
+
+
+ 9. Cara Menjalankan dan Menggunakan Repository
+
+ A. Persyaratan
+- Git telah terinstal pada komputer.
+- Visual Studio Code atau editor teks lainnya.
+- Akun GitHub untuk mengakses repository.
+
+ B. Mengambil Repository
+
+Jalankan perintah berikut pada terminal:
+
+bash
+git clone https://github.com/hendisetiawan-dev/uts_KantinKita_23312164.git
+
+
+Masuk ke folder repository:
+
+bash
+cd uts_KantinKita_23312164
+
+
+ C. Membuka Repository
+
+Jika menggunakan Visual Studio Code, jalankan:
+
+bash
+code .
+
+
+ D. Mengakses Dokumentasi
+
+Buka folder docs untuk melihat dokumentasi proyek, meliputi:
+- Visi produk.
+- Ruang lingkup proyek.
+- Profil pengguna.
+- Kebutuhan fungsional.
+- Kebutuhan nonfungsional.
+- User stories.
+- Acceptance criteria.
+
+ E. Melihat Pekerjaan Proyek
+
+Pengguna dapat membuka menu Issues pada GitHub untuk melihat daftar kebutuhan dan pekerjaan proyek KantinKita.
+
+Repository ini menggunakan Git dan GitHub untuk mengelola perubahan dokumentasi serta mencatat aktivitas pengembangan melalui commit.
+
