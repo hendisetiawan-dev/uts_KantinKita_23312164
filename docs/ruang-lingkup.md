@@ -33,6 +33,13 @@ Berikut fitur yang belum menjadi bagian dari pengembangan KantinKita pada tahap 
 2. Integrasi Pembayaran dengan Bank atau EWallet  
    Sistem belum menyediakan integrasi otomatis dengan layanan perbankan atau dompet digital karena pengembangan awal difokuskan pada pencatatan transaksi dan metode pembayaran.
 
- 4. Batasan Pengembangan
+ 3. Batasan Pengembangan
 
 Pengembangan KantinKita pada tahap awal difokuskan pada kebutuhan operasional kantin kampus. Fitur tambahan di luar ruang lingkup dapat dipertimbangkan untuk pengembangan pada tahap berikutnya.
+
+
+### Alasan Pengecualian Fitur
+
+Integrasi pembayaran dengan bank atau e-wallet belum dimasukkan dalam ruang lingkup pengembangan tahap awal karena membutuhkan kerja sama dengan penyedia layanan pembayaran, konfigurasi API, serta mekanisme keamanan transaksi yang lebih kompleks.
+
+Oleh karena itu, pengembangan awal KantinKita lebih difokuskan pada pencatatan transaksi, pengelolaan pesanan, dan pengelolaan stok agar fungsi utama sistem dapat berjalan dengan baik. Integrasi pembayaran digital dapat dipertimbangkan sebagai pengembangan pada tahap selanjutnya.
